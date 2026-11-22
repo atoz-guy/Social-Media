@@ -1,6 +1,6 @@
 # Cyber Awareness Videos 🛡️
 
-Short, scroll-stopping videos that explain cybersecurity threats in plain language, made for small business owners, website owners, and everyday people. No technical background needed.
+Short, scroll-stopping videos that explain cybersecurity threats in plain language, made for small business owners, website owners, and everyday people. No technical background needed. 
 
 Each video is built to be posted on social media (Facebook, LinkedIn and others) next to a short written post that explains what to do.
 

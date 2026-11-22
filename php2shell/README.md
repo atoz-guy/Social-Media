@@ -10,7 +10,7 @@ A 5-second awareness clip about **PHP2Shell**, a recently reported set of PHP vu
 
 PHP powers millions of websites, including those built with **WordPress**, so small businesses, bloggers and online stores should pay attention.
 
-[![Preview of the two scenes. Click to watch on Facebook](preview.png)](https://www.facebook.com/100006015724701/videos/1001228402349456/)
+[![Preview of the two scenes. Click to watch on Facebook](preview.png)](https://www.facebook.com/100006015724701/videos/1001228402349456/) 
 
 *Click the preview to watch the video on Facebook.*
 

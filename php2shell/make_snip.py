@@ -1,6 +1,6 @@
 """Render a 5-second PHP2Shell PSA clip for Facebook (4:5) and LinkedIn (1:1).
 
-Usage: python make_snip.py
+Usage: python make_snip.py 
 """
 import math
 import random

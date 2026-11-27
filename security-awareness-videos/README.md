@@ -6,7 +6,7 @@ Each video is built to be posted on social media (Facebook, LinkedIn and others)
 
 ## Why this exists
 
-You don't need to be a cybersecurity expert to take cybersecurity seriously. Often, protecting your business starts with knowing the right question to ask. These clips aim to get that question in front of people in about 5 seconds.
+You don't need to be a cybersecurity expert to take cybersecurity seriously. Often, protecting your business starts with knowing the right question to ask. These clips aim to get that question in front of people in about 5 seconds. 
 
 ## Videos
 
